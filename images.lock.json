@@ -1,5 +1,5 @@
 {
-  "terminal": "ghcr.io/dorseg/codex-terminal@sha256:6e9a2ecaeadb89cec97cb55b690fffca511c655f5856483515827f5ddd7da8af",
+  "terminal": "ghcr.io/dorseg/codex-terminal@sha256:db32ae7b6d3bcbdaf782665a54781eea1b938af5c758b2bf5485faca3005adc0",
   "auth": "quay.io/oauth2-proxy/oauth2-proxy@sha256:c3415e8660af553f5e18f5d90db050614c02493c0ac6260ac59442f6d9b12048",
   "https": "docker.io/library/caddy@sha256:0c2243efcf437ab7f7a978f1027fcf0d4f9be8a75df27b1b3fbc5dbe0ffa8cf0",
   "os": {
