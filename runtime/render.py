@@ -34,6 +34,9 @@ def proxy_config(tenant, client, owner_oid, hostname, secret, cookie_secret):
         'cookie_secure': True,
         'cookie_httponly': True,
         'cookie_samesite': 'lax',
+        # Keep each login's PKCE verifier when a browser starts another sign-in.
+        'cookie_csrf_per_request': True,
+        'cookie_csrf_per_request_limit': 16,
         'cookie_expire': '4h',
         'cookie_refresh': '0',
         'pass_access_token': False,
